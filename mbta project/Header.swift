@@ -10,13 +10,13 @@ struct Header: View {
     var body : some View {
         VStack(spacing: 12) {
             
-            Image("MBTA")
+            Image("MBTA") // Asset I included to match the T symbol for Amtrack.  Tried to represent this as a webp(like we talked about) but swift wouldn't support it
                 .resizable()
                 .scaledToFit()
                 .frame(width: 100, height: 100)
                 
             
-            Text("MBTA Subway Alerts")
+            Text("MBTA Subway Alerts") 
                 .font(.title2)
                 .fontWeight(.bold)
                 .foregroundColor(.black)

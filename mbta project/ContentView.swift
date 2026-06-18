@@ -15,7 +15,7 @@ struct ContentView: View {
                 .ignoresSafeArea()
             
             VStack(spacing: 0) {
-                Header();
+                Header(); // took a JavaScript approach where we call the Header and SubwayStatus componets instead of having all logic in a single parent component
                 SubwayStatus();
                 Spacer()
             }
